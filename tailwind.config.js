@@ -1,0 +1,73 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ['./src/**/*.{js,jsx,ts,tsx}', './public/index.html'],
+  theme: {
+    extend: {
+      colors: {
+        ink: {
+          50: '#f4f5f8',
+          100: '#e6e8f0',
+          200: '#c7cbdc',
+          300: '#9ba1c0',
+          400: '#6a7099',
+          500: '#454b74',
+          600: '#2f345a',
+          700: '#20233f',
+          800: '#161830',
+          900: '#0f1122',
+          950: '#0a0b18',
+        },
+        teal: {
+          50: '#eefbfa',
+          100: '#d4f4f1',
+          200: '#a9e9e3',
+          300: '#71d9d1',
+          400: '#3cc0b7',
+          500: '#1fa39b',
+          600: '#17827c',
+          700: '#166865',
+          800: '#155452',
+          900: '#144644',
+        },
+        amber: {
+          50: '#fffaeb',
+          100: '#fef0c7',
+          200: '#fedf8a',
+          300: '#fdc94d',
+          400: '#fbb324',
+          500: '#f5960c',
+          600: '#d97207',
+          700: '#b4520a',
+          800: '#92400e',
+          900: '#78350f',
+        },
+        coral: {
+          50: '#fef3f2',
+          100: '#ffe1de',
+          200: '#ffc8c2',
+          300: '#fea299',
+          400: '#fb6f61',
+          500: '#ef4a3a',
+          600: '#dc2f21',
+          700: '#b8261b',
+          800: '#98241a',
+          900: '#7e241c',
+        },
+        paper: '#f6f5f2',
+      },
+      fontFamily: {
+        display: ['"Space Grotesk"', 'sans-serif'],
+        sans: ['"Inter"', 'sans-serif'],
+        mono: ['"JetBrains Mono"', 'monospace'],
+      },
+      boxShadow: {
+        soft: '0 1px 2px rgba(15, 17, 34, 0.06), 0 8px 24px -12px rgba(15, 17, 34, 0.18)',
+        card: '0 1px 3px rgba(15, 17, 34, 0.08)',
+      },
+      borderRadius: {
+        xl2: '1.25rem',
+      },
+    },
+  },
+  plugins: [],
+};
